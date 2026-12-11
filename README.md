@@ -1,4 +1,8 @@
 # UXCam Unity
+
+> **This plugin is retired.** Use [UXCam for Unity](https://github.com/uxcam/uxcam-unity-plugin) instead. Remove this
+> plugin's files from your project, then [install the new one](https://github.com/uxcam/uxcam-unity-plugin#install).
+
 >Unity support is still in beta
 
 ## Installation
